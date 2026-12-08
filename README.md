@@ -3,7 +3,7 @@
 
 
 <a target="_blank">
-   <img align="right" height="280" width= "280px" alt="Babat" src="https://s8.uupload.ir/files/newlogo4_qfl5.png" />
+   <img align="right" height="280" width= "280px" alt="Babat" src="https://shahabsanei.ir/assets/images/favicons/brand-mark.svg" />
 </a>
 
 

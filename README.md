@@ -1,3 +1,5 @@
+<p align="center"><a href="./README.md"><strong>English</strong></a> &nbsp; / &nbsp; <a href="./README.fa.md"><strong>فارسی</strong></a></p>
+
 <p align="center">
 <a href="https://shahabsanei.ir/"><img src="./assets/hero.png" width="1200" alt="Shahab Sanei — full-stack developer and designer. Design and development for the web." /></a>
 </p>
@@ -63,21 +65,19 @@ I lead development and management at [DefenderX](https://defenderx.ir/) and work
 
 **Frontend**
 
-<p><img src="./assets/skills/nextjs.svg" width="22" height="22" alt="" /> Next.js &nbsp; · &nbsp; <img src="./assets/skills/react.svg" width="22" height="22" alt="" /> React &nbsp; · &nbsp; <img src="./assets/skills/javascript.svg" width="22" height="22" alt="" /> JavaScript &nbsp; · &nbsp; <img src="./assets/skills/vuejs.svg" width="22" height="22" alt="" /> Vue.js &nbsp; · &nbsp; <img src="./assets/skills/nuxtjs.svg" width="22" height="22" alt="" /> Nuxt &nbsp; · &nbsp; <img src="./assets/skills/redux.svg" width="22" height="22" alt="" /> Redux &nbsp; · &nbsp; <img src="./assets/skills/sass.svg" width="22" height="22" alt="" /> Sass &nbsp; · &nbsp; <img src="./assets/skills/html5.svg" width="22" height="22" alt="" /> HTML &nbsp; · &nbsp; <img src="./assets/skills/css3.svg" width="22" height="22" alt="" /> CSS</p>
+<p dir="ltr"><img src="./assets/toolbox/nextjs.png" width="113" height="44" alt="Next.js" /> <img src="./assets/toolbox/react.png" width="104" height="44" alt="React" /> <img src="./assets/toolbox/javascript.png" width="135" height="44" alt="JavaScript" /> <img src="./assets/toolbox/vuejs.png" width="105" height="44" alt="Vue.js" /> <img src="./assets/toolbox/nuxtjs.png" width="104" height="44" alt="Nuxt" /> <img src="./assets/toolbox/redux.png" width="104" height="44" alt="Redux" /> <img src="./assets/toolbox/sass.png" width="104" height="44" alt="Sass" /> <img src="./assets/toolbox/html5.png" width="104" height="44" alt="HTML" /> <img src="./assets/toolbox/css3.png" width="104" height="44" alt="CSS" /></p>
 
 **Backend**
 
-<p><img src="./assets/skills/nodejs.svg" width="22" height="22" alt="" /> Node.js &nbsp; · &nbsp; <img src="./assets/skills/express.svg" width="22" height="22" alt="" /> Express &nbsp; · &nbsp; <img src="./assets/skills/mongodb.svg" width="22" height="22" alt="" /> MongoDB &nbsp; · &nbsp; <img src="./assets/skills/lua.svg" width="22" height="22" alt="" /> Lua</p>
+<p dir="ltr"><img src="./assets/toolbox/nodejs.png" width="113" height="44" alt="Node.js" /> <img src="./assets/toolbox/express.png" width="113" height="44" alt="Express" /> <img src="./assets/toolbox/mongodb.png" width="113" height="44" alt="MongoDB" /> <img src="./assets/toolbox/lua.png" width="104" height="44" alt="Lua" /> <img src="./assets/toolbox/ai.png" width="210" height="44" alt="AI Engine Technology" /></p>
 
 **Network & infrastructure**
 
-<p><img src="./assets/skills/cisco.svg" width="22" height="22" alt="" /> Cisco &nbsp; · &nbsp; <img src="./assets/skills/mikrotik.svg" width="22" height="22" alt="" /> MikroTik / RouterOS</p>
-
-TCP/IP & routing · LAN/WAN design · Firewall & security · VPN & remote access
+<p dir="ltr"><img src="./assets/toolbox/cisco.png" width="104" height="44" alt="Cisco" /> <img src="./assets/toolbox/mikrotik.png" width="203" height="44" alt="MikroTik / RouterOS" /> <img src="./assets/toolbox/routing.png" width="180" height="44" alt="TCP/IP &amp; Routing" /> <img src="./assets/toolbox/lan-wan.png" width="165" height="44" alt="LAN/WAN Design" /> <img src="./assets/toolbox/security.png" width="203" height="44" alt="Firewall &amp; Security" /> <img src="./assets/toolbox/vpn.png" width="203" height="44" alt="VPN &amp; Remote Access" /></p>
 
 **Design & visual tools**
 
-<p><img src="./assets/skills/figma.svg" width="22" height="22" alt="" /> Figma &nbsp; · &nbsp; <img src="./assets/skills/photoshop.svg" width="22" height="22" alt="" /> Photoshop &nbsp; · &nbsp; <img src="./assets/skills/illustrator.svg" width="22" height="22" alt="" /> Illustrator &nbsp; · &nbsp; <img src="./assets/skills/aftereffects.svg" width="22" height="22" alt="" /> After Effects &nbsp; · &nbsp; <img src="./assets/skills/premierepro.svg" width="22" height="22" alt="" /> Premiere &nbsp; · &nbsp; <img src="./assets/skills/xd.svg" width="22" height="22" alt="" /> Adobe XD</p>
+<p dir="ltr"><img src="./assets/toolbox/figma.png" width="104" height="44" alt="Figma" /> <img src="./assets/toolbox/photoshop.png" width="128" height="44" alt="Photoshop" /> <img src="./assets/toolbox/illustrator.png" width="143" height="44" alt="Illustrator" /> <img src="./assets/toolbox/aftereffects.png" width="158" height="44" alt="After Effects" /> <img src="./assets/toolbox/premierepro.png" width="120" height="44" alt="Premiere" /> <img src="./assets/toolbox/xd.png" width="120" height="44" alt="Adobe XD" /></p>
 
 ## Experience
 
@@ -137,21 +137,6 @@ TCP/IP & routing · LAN/WAN design · Firewall & security · VPN & remote access
 | [Matnara](https://shahabsanei.ir/works/matnara-brand) | Logo and visual identity system design for Matnara. |
 | [Shahab Sanei — Visual Identity](https://shahabsanei.ir/works/shahab-sanei-identity) | Personal visual identity design for Shahab Sanei, centered on the SH monogram. |
 
-</details>
-
-<details>
-<summary><strong>فارسی — دربارهٔ من</strong></summary>
-<div dir="rtl">
-
-### شهاب صانعی؛ توسعه‌دهنده و طراح محصول
-
-توسعه‌دهندهٔ فول‌استک با تجربه در طراحی رابط کاربری، توسعهٔ وب و زیرساخت شبکه هستم؛ از ایده‌پردازی و طراحی تجربهٔ کاربری تا پیاده‌سازی و نگهداری محصول. برنامه‌نویسی را از سال ۲۰۱۴ با Lua و توسعهٔ سرورهای بازی آغاز کردم و از سال ۲۰۱۶ وارد توسعهٔ وب شدم.
-
-حوزه‌های کاری من شامل توسعهٔ فرانت‌اند و بک‌اند، طراحی UI/UX، طراحی هویت بصری و راهکارهای شبکه است. در DefenderX روی توسعه و مدیریت پروژه و در نگین کلاد روی طراحی تجربه و رابط کاربری و مدیریت محصول فعالیت می‌کنم.
-
-برای مشاهدهٔ معرفی پروژه‌ها، مطالعه‌های موردی، تصاویر و رزومهٔ کامل، به [وب‌سایت شخصی من](https://shahabsanei.ir/) مراجعه کنید.
-
-</div>
 </details>
 
 ## Have a project in mind?

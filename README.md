@@ -69,7 +69,7 @@ I lead development and management at [DefenderX](https://defenderx.ir/) and work
 
 **Backend**
 
-<p dir="ltr"><img src="./assets/toolbox/nodejs.png" width="113" height="44" alt="Node.js" /> <img src="./assets/toolbox/express.png" width="113" height="44" alt="Express" /> <img src="./assets/toolbox/mongodb.png" width="113" height="44" alt="MongoDB" /> <img src="./assets/toolbox/lua.png" width="104" height="44" alt="Lua" /> <img src="./assets/toolbox/ai.png" width="210" height="44" alt="AI Engine Technology" /></p>
+<p dir="ltr"><img src="./assets/toolbox/nodejs.png" width="113" height="44" alt="Node.js" /> <img src="./assets/toolbox/express-original.png" width="113" height="44" alt="Express" /> <img src="./assets/toolbox/mongodb.png" width="113" height="44" alt="MongoDB" /> <img src="./assets/toolbox/lua.png" width="104" height="44" alt="Lua" /> <img src="./assets/toolbox/ai.png" width="210" height="44" alt="AI Engine Technology" /></p>
 
 **Network & infrastructure**
 

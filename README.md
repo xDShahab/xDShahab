@@ -8,8 +8,6 @@
 
 <p align="center"><img src="./assets/visual/build-en.png" width="31%" alt="Web applications" /> <img src="./assets/visual/design-en.png" width="31%" alt="UI/UX & visual identity" /> <img src="./assets/visual/connect-en.png" width="31%" alt="Network infrastructure" /></p>
 
-<table width="100%"><tr><td width="50%" align="center"><a href="https://defenderx.ir/"><strong>DefenderX ↗</strong></a><br/><sub>Development & project management</sub></td><td width="50%" align="center"><a href="https://negincloud.com/"><strong>Negin Cloud ↗</strong></a><br/><sub>UI/UX & product management</sub></td></tr></table>
-
 ## Selected work
 
 <table width="100%"><tr><td width="33%" align="center" valign="top"><a href="https://shahabsanei.ir/works/postamail"><img src="./assets/projects/postamail.webp" width="100%" alt="PostaMail" /></a><br/><strong><a href="https://shahabsanei.ir/works/postamail">PostaMail</a></strong><br/><sub>Email platform · Full stack</sub></td><td width="33%" align="center" valign="top"><a href="https://shahabsanei.ir/works/mallyar-agent"><img src="./assets/projects/mallyar-agent.webp" width="100%" alt="MallYar Agent" /></a><br/><strong><a href="https://shahabsanei.ir/works/mallyar-agent">MallYar Agent</a></strong><br/><sub>Finance app · Full stack</sub></td><td width="33%" align="center" valign="top"><a href="https://shahabsanei.ir/works/negin-cloud-3"><img src="./assets/projects/negin-cloud-3.webp" width="100%" alt="Negin Cloud" /></a><br/><strong><a href="https://shahabsanei.ir/works/negin-cloud-3">Negin Cloud</a></strong><br/><sub>Branding · UI/UX · Frontend</sub></td></tr>
